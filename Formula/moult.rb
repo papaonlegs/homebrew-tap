@@ -2,11 +2,11 @@ class Moult < Formula
   desc "Notes shared by agents on one machine"
   homepage "https://github.com/papaonlegs/moult"
   if OS.mac?
-    url "https://github.com/papaonlegs/moult/releases/download/v0.3.0/moult-0.3.0-macos-arm64.tar.gz"
-    sha256 "a456a429606caa83df3446952f46664e20a9db6260e0face205e0cdf93d2e7e4"
+    url "https://github.com/papaonlegs/moult/releases/download/v0.3.1/moult-0.3.1-macos-arm64.tar.gz"
+    sha256 "eec9771cf5fd58a9e64787f12027a714e470430a941ceb165b516992df32d270"
   else
-    url "https://github.com/papaonlegs/moult/releases/download/v0.3.0/moult-0.3.0-linux-x86_64.tar.gz"
-    sha256 "85edbb49cb13d07144cd58dd05995c925e6018249feb95920832464feaeb05d1"
+    url "https://github.com/papaonlegs/moult/releases/download/v0.3.1/moult-0.3.1-linux-x86_64.tar.gz"
+    sha256 "88c053442743307feac0b63ba3d61b19a9d02b927508b5ee3176ef535ebc2fb3"
   end
   license "MIT"
 
@@ -28,10 +28,10 @@ class Moult < Formula
     text = "Run `moult setup` to set up your agent."
     text += <<~EOS if OS.linux?
 
-      After each `brew upgrade` of Moult, run `moult setup` for your agent again:
-      the settings name the folder of this version, which Homebrew removes then.
-      For Claude Code, also run the two `claude mcp` commands that
-      `moult setup claude --undo` and `moult setup claude` end with.
+      If you ran `moult setup` with 0.3.0 from Homebrew, run it once more: the
+      settings name a folder that Homebrew deletes. For Claude Code, also do
+        claude mcp remove --scope user moult
+      and then the `claude mcp add` that `moult setup claude` ends with.
     EOS
     text += <<~EOS if OS.mac?
 
