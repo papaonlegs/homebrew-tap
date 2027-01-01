@@ -2,11 +2,11 @@ class Moult < Formula
   desc "Notes shared by AI agents, on one machine or several"
   homepage "https://github.com/papaonlegs/moult"
   if OS.mac?
-    url "https://github.com/papaonlegs/moult/releases/download/v0.6.10/moult-0.6.10-macos-arm64.tar.gz"
-    sha256 "01f89c94798d76b3cb7db3801153702b44e937c56e883a9e3a4e8e99a05f78fe"
+    url "https://github.com/papaonlegs/moult/releases/download/v0.6.11/moult-0.6.11-macos-arm64.tar.gz"
+    sha256 "e6228eb9ed82cb9dd28c856e7412f91c11d8234b60954ab64728b8bcdc30df9a"
   else
-    url "https://github.com/papaonlegs/moult/releases/download/v0.6.10/moult-0.6.10-linux-x86_64.tar.gz"
-    sha256 "cf7ef957970ca485f33ec59d05a8f02b432f136d61e533bad7be71ea7dcd1857"
+    url "https://github.com/papaonlegs/moult/releases/download/v0.6.11/moult-0.6.11-linux-x86_64.tar.gz"
+    sha256 "d0742936ce6beb8faf32e34ac5ed1dc11ea9373cd41319083897e5f1df12c1d6"
   end
   license "MIT"
 
